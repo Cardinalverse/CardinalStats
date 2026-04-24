@@ -1,4 +1,4 @@
-require(CardinalXYZ)
+require(CardinalStats)
 require(testthat)
 
 test_that("multiplication works", {

@@ -1,4 +1,4 @@
-# CardinalXYZ 0.0.1 (YYYY-MM-DD)
+# CardinalStats 0.0.1 (YYYY-MM-DD)
 
 ## New features
 

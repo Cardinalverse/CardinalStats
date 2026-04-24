@@ -1,6 +1,6 @@
-Package: CardinalXYZ
+Package: CardinalStats
 Type: Package
-Title: <<A short descriptive title>>
+Title: Statistical learning for mass spectrometry imaging
 Version: 0.0.1
 Date: YYYY-MM-DD
 Authors@R: c(
@@ -20,7 +20,7 @@ Authors@R: c(
 	person("Olga", "Vitek",
 		email = "o.vitek@northeastern.edu",
 		role = "fnd"))
-Description: <<A longer paragraph description>>
+Description: Statistical modeling and machine learning methods for mass spectrometry imaging analysis in Cardinal
 License: Artistic-2.0 | file LICENSE
 Depends: R (>= 4.6)
 Imports: methods
@@ -30,9 +30,13 @@ Suggests:
     knitr,
     rmarkdown
 VignetteBuilder: knitr
-biocViews: Software, Infrastructure, Proteomics, Lipidomics,
-	MassSpectrometry, ImagingMassSpectrometry, ImmunoOncology,
-	Normalization, Clustering, Classification, Regression
+biocViews: 
+	Software,
+	MassSpectrometry,
+	ImagingMassSpectrometry,
+	Clustering,
+	Classification,
+	Regression
 URL: http://www.cardinalmsi.org
-BugReports: https://github.com/kuwisdelu/CardinalXYZ/issues
+BugReports: https://github.com/kuwisdelu/CardinalStats/issues
 Config/testthat/edition: 3

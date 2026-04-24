@@ -1,8 +1,8 @@
-\name{CardinalXYZ-package}
-\alias{CardinalXYZ-package}
+\name{CardinalStats-package}
+\alias{CardinalStats-package}
 \docType{package}
 
-\alias{CardinalXYZ}
+\alias{CardinalStats}
 
 \title{Short description of package}
 
@@ -13,7 +13,7 @@ Longer description of package.
 \details{
 Detailed description of package.
 
-See \code{browseVignettes("CardinalXYZ")} to view a user guide and vignettes of common workflows.
+See \code{browseVignettes("CardinalStats")} to view a user guide and vignettes of common workflows.
 }
 
 \author{

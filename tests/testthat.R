@@ -1,4 +1,4 @@
 library(testthat)
-library(CardinalXYZ)
+library(CardinalStats)
 
-test_check("CardinalXYZ")
+test_check("CardinalStats")
